@@ -1,0 +1,12 @@
+# Rotations happen at 12 am and 12 pm in this time zone (CET = Europe/Paris, Europe/Berlin, ...)
+timezone: Europe/Paris
+
+shop-npc:
+  name: FemboyHass
+  name-color: "#FFB6C1"   # light pink
+  skin: mangkorn5kdlove
+  # The shop NPC only looks at players within this many blocks
+  look-range: 8
+
+# How long an NPC stops at each /sidepoint to look the way you were looking (seconds)
+side-point-pause-seconds: 2
