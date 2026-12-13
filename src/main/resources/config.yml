@@ -1,6 +1,0 @@
-# Rotations happen at 12 am and 12 pm in this time zone (CET = Europe/Paris, Europe/Berlin, ...)
-timezone: Europe/Paris
-
-shop-npc:
-  name: Violet
-  skin: DarkAuction
